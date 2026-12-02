@@ -1,0 +1,21 @@
+{
+  "id": "system.battery.tweak",
+  "name": "Battery Tweak",
+  "description": "Reads battery status, capacity, temperature, and charging state.",
+  "author": "OmniRoot Core",
+  "version": "1.0.0",
+  "requiresRoot": false,
+  "iconBase64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMmMzNWUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIyIiB5PSI3IiB3aWR0aD0iMTgiIGhlaWdodD0iMTAiIHJ4PSIyIiByeT0iMiIvPjxwYXRoIGQ9Ik0yMyAxMXYyIi8+PHBhdGggZD0iTTEwIDlsLTMgM2g0bC0zIDMiLz48L3N2Zz4=",
+  "risk": "SAFE",
+  "tool": {
+    "id": "battery_status",
+    "name": "Battery Status",
+    "description": "Returns current battery level, status, voltage, and temperature.",
+    "inputSchema": "{\"type\":\"object\",\"properties\":{}}",
+    "commands": [
+      "echo '=== BATTERY ==='; dumpsys battery 2>/dev/null || cat /sys/class/power_supply/battery/uevent 2>/dev/null"
+    ],
+    "argsMapping": {},
+    "risk": "READ_ONLY"
+  }
+}
