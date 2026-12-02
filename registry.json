@@ -1,0 +1,23 @@
+{
+  "id": "system.batch.diag",
+  "name": "System Diagnostics Bundle",
+  "description": "Runs multiple system diagnostics in one call.",
+  "author": "OmniRoot Core",
+  "version": "1.0.0",
+  "requiresRoot": false,
+  "iconBase64": "",
+  "risk": "SAFE",
+  "tool": {
+    "id": "snapshot",
+    "name": "System Snapshot",
+    "description": "Returns memory, network, and uptime info.",
+    "inputSchema": "{\"type\":\"object\",\"properties\":{}}",
+    "commands": [
+      "echo '=== UPTIME ==='; uptime",
+      "echo '=== MEMORY ==='; cat /proc/meminfo | head -n 3",
+      "echo '=== NETWORK ==='; ip -br addr"
+    ],
+    "argsMapping": {},
+    "risk": "READ_ONLY"
+  }
+}
