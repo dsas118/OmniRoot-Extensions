@@ -1,0 +1,24 @@
+{
+  "id": "system.root.shell",
+  "name": "Root Shell",
+  "description": "Executes a read-only root shell check and displays superuser environment info.",
+  "author": "OmniRoot Core",
+  "version": "1.0.0",
+  "requiresRoot": true,
+  "iconBase64": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNlYTQzMzUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cG9seWxpZ29uIGRvbT0iIiBwb2ludHM9IjQgMTcgMTAgMTEgNCA1Ii8+PGxpbmUgeDE9IjEyIiB5MT0iMTkiIHgyPSIyMCIgeTI9IjE5Ii8+PC9wb2x5bGlnb24+PC9zdmc+",
+  "risk": "HIGH",
+  "tool": {
+    "id": "root_exec_check",
+    "name": "Root Shell Runner",
+    "description": "Checks su binary availability and runs a diagnostic root identity check.",
+    "inputSchema": "{\"type\":\"object\",\"properties\":{\"cmd\":{\"type\":\"string\"}}}",
+    "commands": [
+      "echo '=== ID ==='; id",
+      "echo '=== SU CHECK ==='; which su 2>/dev/null || echo 'su not found in PATH'"
+    ],
+    "argsMapping": {
+      "cmd": "--cmd"
+    },
+    "risk": "WRITE_SYSTEM"
+  }
+}
