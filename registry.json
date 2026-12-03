@@ -2,12 +2,20 @@
   "version": "1",
   "extensions": [
     {
-      "manifestUrl": "https://raw.githubusercontent.com/dsas118/OmniRoot-Extensions/main/root-shell/manifest.json",
+      "name": "Battery Tweak",
+      "author": "OmniRoot Core",
+      "description": "Reads battery status, capacity, temperature, and charging state.",
       "category": "System",
+      "manifestUrl": "https://raw.githubusercontent.com/dsas118/OmniRoot-Extensions/refs/heads/main/battery-tweak/manifest.json",
       "verified": true
     },
     {
-      "manifestUrl": "https://raw.githubusercontent.com/dsas118/OmniRoot-Extensions/main/battery-tweak/manifest.json"
+      "name": "Network Diag",
+      "author": "OmniRoot Core",
+      "description": "Network ping and DNS diagnostics.",
+      "category": "Network",
+      "manifestUrl": "https://raw.githubusercontent.com/dsas118/OmniRoot-Extensions/refs/heads/main/root-shell/manifest.json",
+      "verified": true
     }
   ]
 }
